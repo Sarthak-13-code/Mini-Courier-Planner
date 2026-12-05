@@ -1,7 +1,10 @@
-
 # Mini-Courier Planner
 
 ### Design and Analysis of Algorithms — Capstone Project
+
+**Submitted by:** Sarthak Gupta  
+**Roll No.:** 2501420068  
+**Under the supervision of:** Dr. Vishwanil Suman
 
 A Python-based courier delivery planning system that applies fundamental algorithmic techniques to parcel prioritization, vehicle capacity optimization, shortest path calculation and delivery route planning.
 
@@ -349,8 +352,6 @@ Mini-Courier-Planner/
 ├── screenshots/
 │   └── 15 project screenshots
 │
-├── report/
-│
 ├── data_loader.py
 ├── main.py
 ├── visualization.py
@@ -368,6 +369,13 @@ Mini-Courier-Planner/
 - Python 3
 - pip
 - Git (optional for cloning)
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/Sarthak-13-code/Mini-Courier-Planner.git
+cd Mini-Courier-Planner
+```
 
 ### Install Dependencies
 
@@ -479,8 +487,8 @@ The results directory contains the generated delivery plan, benchmark datasets a
 - [x] Final delivery plan generation
 - [x] Screenshot documentation
 - [x] README documentation
-- [ ] Final project report
-- [ ] GitHub submission
+- [ ] Final project report upload (pending)
+- [x] Project files uploaded to GitHub
 
 ## 18. Conclusion
 
