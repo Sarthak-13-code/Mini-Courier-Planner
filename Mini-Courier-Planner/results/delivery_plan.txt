@@ -1,0 +1,36 @@
+===========================================================================
+                    FINAL DELIVERY PLAN
+===========================================================================
+Total available parcels: 10
+Selected parcels: 6
+Rejected parcels: 4
+Vehicle capacity: 20 kg
+Total loaded weight: 20 kg
+Maximum delivery value: 335
+Remaining capacity: 0 kg
+Vehicle utilization: 100.00%
+Delivery destinations: 6
+Total delivery distance: 41 km
+Returned to Warehouse: Yes
+
+Selected parcel IDs:
+P009, P004, P001, P007, P008, P010
+
+Rejected parcel IDs:
+P002, P003, P005, P006
+
+Delivery tour:
+Warehouse -> A -> B -> C -> E -> D -> G -> Warehouse
+
+Complete road path:
+Warehouse -> A -> B -> C -> E -> D -> G -> D -> A -> Warehouse
+
+Algorithms used:
+1. Merge Sort - Divide and Conquer
+2. 0/1 Knapsack - Dynamic Programming
+3. Dijkstra - Greedy Algorithm
+4. Nearest Neighbor TSP - Greedy Heuristic
+
+Route solution type: Approximate
+Delivery deadlines are used for sorting only.
+===========================================================================

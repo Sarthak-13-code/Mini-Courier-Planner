@@ -1,0 +1,21 @@
+algorithm,input_size,median_time_ms
+Merge Sort,100,0.478
+Merge Sort,250,1.6117
+Merge Sort,500,3.29215
+Merge Sort,1000,8.06165
+Merge Sort,2000,16.214599999999997
+0/1 Knapsack,50,1.24675
+0/1 Knapsack,100,3.2950999999999997
+0/1 Knapsack,200,7.95965
+0/1 Knapsack,400,15.3792
+0/1 Knapsack,800,17.38155
+Dijkstra,20,0.028650000000000002
+Dijkstra,50,0.04765
+Dijkstra,100,0.10250000000000001
+Dijkstra,200,0.2232
+Dijkstra,400,0.5382
+Nearest Neighbor TSP,5,0.0346
+Nearest Neighbor TSP,10,0.10965
+Nearest Neighbor TSP,15,0.5151
+Nearest Neighbor TSP,20,0.48345
+Nearest Neighbor TSP,25,0.7986500000000001

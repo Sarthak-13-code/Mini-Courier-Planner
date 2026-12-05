@@ -1,0 +1,5 @@
+algorithm,average,median,minimum,maximum,complexity
+Merge Sort,18.1703,16.9,11.2,152.8,O(n log n)
+0/1 Knapsack,81.5311,65.3,36.6,3687.7,O(nW)
+Dijkstra,16.3888,12.0,6.2,2108.8,O((V+E) log V)
+Nearest Neighbor TSP,197.1123,105.9,54.0,51417.5,O(k(V+E) log V + k^2)
